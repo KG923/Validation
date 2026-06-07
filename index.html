@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>VALIDATION IN JS</h1>
+    <p>Validation is the process of establishing the truth, accuracy, or authority of something. It confirms that a product, service, or system meets its intended requirements and satisfies user needs. The concept spans several specialized fields.</p><br>
+
+    <label>Enter your age:</label><br>
+     <input  type="number" id="myinput" placeholder="Your age">
+      <button onclick="touch()">Check</button>
+      <h3 id="h3"></h3>
+     <script>
+       function touch(){
+       let myinput=document.getElementById("myinput").value;
+            if (myinput<18){
+               document.getElementById("h3").innerHTML=`Youre not allowed to vote`;
+
+            }
+            else{
+                document.getElementById("h3").innerHTML=`You're allowed to vote`;
+            }
+        }
+
+     
+     </script>
+</body>
+</html>
